@@ -1,0 +1,30 @@
+TECHSTORE — Loja virtual (Trabalho de Programação Web — UNAMA)
+
+INTEGRANTE:
+- Caio Henrique dos Santos Vaz — BCC 2º turno / Manhã
+
+COMO RODAR:
+1. Copie a pasta "loja-virtual" para C:\xampp\htdocs\
+2. No XAMPP, inicie o Apache e o MySQL
+3. Abra http://localhost/phpmyadmin, vá na aba SQL,
+   cole o conteúdo do arquivo database.sql e clique em Executar
+4. Acesse http://localhost/loja-virtual
+
+TECNOLOGIAS: HTML5, CSS3, JavaScript, PHP (PDO) e MySQL
+API de CEP: ViaCEP (https://viacep.com.br)
+
+PÁGINAS:
+- index.php ............ vitrine da loja com busca por nome e categoria
+- cadastro_cliente.php . cadastro de clientes (endereço preenchido pelo CEP)
+- cadastro_produto.php . cadastro de produtos com foto
+- carrinho.php ......... carrinho de compras + cálculo do frete pelo CEP
+- finalizar.php ........ salva a compra no banco
+- pedido.php ........... comprovante da compra
+- compras.php .......... lista de compras e mudança de status
+
+BANCO DE DADOS (loja_db):
+- categorias   (1 categoria -> N produtos)
+- clientes     (1 cliente -> N compras)
+- produtos
+- compras
+- itens_compra (liga compras e produtos: relacionamento N:N)
