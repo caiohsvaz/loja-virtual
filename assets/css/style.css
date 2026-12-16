@@ -1,0 +1,89 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+    --cor-principal: #4f46e5;
+    --cor-escura: #1e1b4b;
+    --cor-fundo: #f4f5fb;
+    --cor-texto: #1f2937;
+    --cor-cinza: #6b7280;
+    --verde: #16a34a;
+    --vermelho: #dc2626;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container { width: 92%; max-width: 1150px; margin: 0 auto; }
+main { flex: 1; padding: 30px 0; }
+
+/* ===== Cabeçalho ===== */
+.topo { background: var(--cor-escura); padding: 16px 0; }
+.topo-conteudo { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+nav a { color: #c7d2fe; text-decoration: none; font-weight: 500; }
+nav a:hover { color: #fff; }
+.btn-carrinho { background: var(--cor-principal); color: #fff !important; padding: 8px 14px; border-radius: 8px; }
+
+/* ===== Títulos ===== */
+h1 { margin-bottom: 20px; color: var(--cor-escura); }
+h2 { margin: 25px 0 15px; color: var(--cor-escura); }
+
+/* ===== Botões ===== */
+.btn {
+    display: inline-block; background: var(--cor-principal); color: #fff;
+    border: none; padding: 10px 18px; border-radius: 8px;
+    font-size: 1rem; cursor: pointer; text-decoration: none; text-align: center;
+}
+.btn:hover { opacity: .9; }
+.btn-verde { background: var(--verde); }
+.btn-vermelho { background: var(--vermelho); }
+.btn-pequeno { padding: 6px 12px; font-size: .9rem; }
+
+/* ===== Vitrine de produtos ===== */
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; }
+.card {
+    background: #fff; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,.06); display: flex; flex-direction: column;
+}
+.card img, .card .sem-foto { width: 100%; height: 180px; object-fit: cover; background: #e0e7ff; }
+.card .sem-foto { display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+.card-corpo { padding: 15px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card-corpo .categoria { font-size: .8rem; color: var(--cor-principal); text-transform: uppercase; font-weight: bold; }
+.card-corpo .descricao { color: var(--cor-cinza); font-size: .9rem; flex: 1; }
+.preco { font-size: 1.4rem; font-weight: bold; color: var(--cor-escura); }
+
+/* ===== Formulários ===== */
+.caixa { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.06); margin-bottom: 25px; }
+.form-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
+label { display: block; font-weight: 600; margin-bottom: 5px; font-size: .9rem; }
+input, select, textarea {
+    width: 100%; padding: 10px; border: 1px solid #d1d5db;
+    border-radius: 8px; font-size: 1rem; font-family: inherit;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--cor-principal); border-color: transparent; }
+.campo-inteiro { grid-column: 1 / -1; }
+
+/* ===== Tabelas ===== */
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+th { background: #eef2ff; color: var(--cor-escura); }
+
+/* ===== Mensagens ===== */
+.alerta { padding: 14px; border-radius: 8px; margin-bottom: 20px; }
+.alerta-sucesso { background: #dcfce7; color: #166534; }
+.alerta-erro { background: #fee2e2; color: #991b1b; }
+
+/* ===== Busca ===== */
+.busca { display: flex; gap: 10px; margin-bottom: 25px; flex-wrap: wrap; }
+.busca input { flex: 1; min-width: 200px; }
+.busca select { width: auto; }
+
+/* ===== Rodapé ===== */
+.rodape { background: var(--cor-escura); color: #c7d2fe; text-align: center; padding: 20px; }
